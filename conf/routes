@@ -1,0 +1,3 @@
+# conf/routes
+GET     /health                 com.telegrambot.controllers.HealthController.ok
+POST    /telegram/webhook        com.telegrambot.controllers.TelegramWebhookController.webhook
